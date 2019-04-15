@@ -6,3 +6,4 @@
 ## Awesome
 
 * [Awesome WooCommerce](https://github.com/PageSpeedPlus/wp-code-snippets/wiki/Awesome-WooCommerce)
+* [Awesome WP Speed Up](https://github.com/PageSpeedPlus/wp-code-snippets/wiki/Awesome-WP-Speed-Up)
