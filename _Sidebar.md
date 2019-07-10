@@ -1,5 +1,3 @@
-__TOC__
-
 ## Main Wikis
   * [Linux / Ubuntu Wiki](https://github.com/PageSpeedPlus/ubuntu/wiki)
   * [WordPress Dev Wiki](https://github.com/PageSpeedPlus/wp-code-snippets/wiki)
