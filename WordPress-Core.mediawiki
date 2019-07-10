@@ -1,3 +1,65 @@
+__TOC__
+
+==Unnötige Links im Head entfernen==
+
+WordPress generiert einen Haufen unnötiger Links im Head und diese lassen sich mit folgendem Snippet schnell und einfach entfernen. Keine Sorge, alles wichtige bleibt weiterhin erhalten. Solltet ihr eine der unteren Funktionen noch nutzen oder benötigen, entfernt einfach die entsprechende Zeile aus dem Snippet. Meine Empfehlung ist aber ganz klar: Alles was unten im Snippet vorhanden ist, ist meist auch überflüssig und sollte dementsprechend auch deaktiviert bzw. aus dem Head entfernt werden. WordPress ist schon aufgebläht genug und so etwas kostet Leistung.
+
+==WordPress Heartbeat API==
+
+Die sogenannte WordPress Heartbeat API funktioniert wie eine Art Puls bzw. Herz, was in regelmäßigen Abständen schlägt. Immer wieder kontrolliert WordPress sich so selbst und prüft was genau sich geändert hat. Dieser Vorgang frisst unfassbar viel Leistung und ist eigentlich komplett überflüssig. Wer die WordPress Heartbeat API deaktiviert, kann allerdings auch kein Autosave etc. mehr nutzen. Mehr dazu im entsprechenden Artikel. Mit dem Code dort wird die Heartbeat API von WordPress jedenfalls komplett deaktiviert, was eine Menge Performance einbringt und den eigenen Server spürbar entlastet.
+
+==Emoji-Support deaktivieren==
+
+Der Inline-Style vom Comment Widget ist eine Sache, die ständige Einbindung und der beständige Support von Emojis eine ganz andere. Dieser Code wird nämlich dauerhaft und vollautomatisiert eingefügt, ohne dass sich die Emojis im Admin von WordPress deaktivieren lassen. Ziemlich nervig und vor allem richtig schlecht für die Performance. Also weg mit der Emoji-Unterstützung, zumindest wenn ihr die albernen Symbole nicht benötigt. Der normale Blogger benötigt so einen Quatsch jedenfalls nicht.
+
+==Embeds und Responsive Images deaktivieren==
+Wo wir gerade so fleißig beim deaktivieren sind, fallen mir auch gleich die Embeds und Responsive Images auf, welche mit WordPress 4.4 integriert wurden. Die Embeds benötigt so gut wie niemand, die Responsive Images ebenfalls nicht. Zumindest im normalen Einsatz ist ersteres nämlich ein vollkommen sinnloser Performance-Fresser und letzteres kaum anzuraten, es sei denn ihr integriert Bilder gigantischer Ausmaße. Da genau das aber eher selten der Fall sein dürfte, gehören die Embeds und Responsive Images von WordPress deaktiviert.
+
+==XML-RPC komplett deaktivieren==
+
+Die XML-RPC Schnittstelle von WordPress war schon des Öfteren mal ein echtes Problem. So diente selbige als Angriffsfläche und war lange Zeit eine Sicherheitslücke, wurde sogar für erfolgreiche DDoS-Attacken missbraucht. Nicht zuletzt deshalb, aber auch weil sie so gut wie niemand benötigt, sollte die XML-RPC Schnittstelle von WordPress komplett und restlos deaktiviert werden. Wie genau ihr vorgehen müsst, ist im verlinkten Artikel bestens beschrieben.
+
 ==WordPress Kommentare==
 
-WordPress Kommentare sind schon lange ein heikles Thema. Auf der einen Seite sind die statischen Kommentare einfach nicht mehr zeitgemäß, auf der anderen sind sie nicht wirklich schnell geladen. Das hat viele Gründe, zum Beispiel den Flaschenhals Datenbank, aber auch die ressourcenhungrige Abwehr von Kommentar-Spam. Inzwischen haben sich daher auch Systeme wie Disqus etabliert, wobei im Grunde alle Konkurrenten von Disqus gar nicht mehr bestehen. Wer Kommentare via externen Service nutzen möchte, setzt daher auf Disqus, auch weil dieses inzwischen wirklich weit verbreitet ist und die meisten Internetaffinen Nutzer einen Account besitzen. Doch wie kann ein externer Service schneller sein, wo er doch erst geladen und integriert werden muss?
+WordPress Kommentare sind schon lange ein heikles Thema. Auf der einen Seite sind die statischen Kommentare einfach nicht mehr zeitgemäß, auf der anderen sind sie nicht wirklich schnell geladen. Das hat viele Gründe, zum Beispiel den Flaschenhals Datenbank, aber auch die ressourcenhungrige Abwehr von Kommentar-Spam. Inzwischen haben sich daher auch Systeme wie Disqus etabliert, wobei im Grunde alle Konkurrenten von Disqus gar nicht mehr bestehen. Wer Kommentare via externen Service nutzen möchte, setzt daher auf Disqus, auch weil dieses inzwischen wirklich weit verbreitet ist und die meisten Internetaffinen Nutzer einen Account besitzen.
+
+===Optimieren===
+
+====Inline-Style vom Kommentar-Widget entfernen====
+
+Falls ihr das Recent Comments Widget von WordPress verwendet, findet ihr im Header Inline-Style von genau diesem. Der ist allerdings vollkommen überflüssig und im Bereich der Suchmaschinenoptimierung auch alles andere als gern gesehen. Außerdem bremst er den Code unnötig aus, weshalb der Inline-Style mit folgendem Snippet ganz einfach entfernt werden kann und auch entfernt werden sollte. Natürlich nur wenn ihr das entsprechende Widget im Einsatz habt.
+
+===Deaktivieren===
+
+Keine Lust mehr auf den ständigen Spam? Kein Interesse mehr daran extra ein Antispam Plugin einzusetzen, welches viel Leistung frisst, nur um schwachsinnige Kommentare auszusortieren? Kann ich verstehen, zumal viele Kommentare leider keinen Mehrwert haben bzw. sich Systeme wie Disqus und Co viel besser zum kommentieren eigenen, als das altbackene Feature von WordPress selbst. Wer seine Kommentare komplett deaktivieren möchte, findet hier nun also das passende Snippet. Da anschließend keine Spam-Anfragen mehr durchkommen, kein Antispam Plugin genutzt werden muss und auch sonst nichts in die Datenbank für Kommentare geschrieben wird, bringt das Abschalten der Kommentare eine Menge Leistung und entlastet den eigenen Server bzw. die MySQL-Datenbank enorm.
+
+====Global deaktivieren in den WordPress Optionen====
+
+Du kannst dies tun, indem du in deinem WordPress-Dashboard unter Einstellungen in "Diskussion" klickst und dann die Option "Erlaube es Leuten, Kommentare zu neuen Artikeln zu schreiben" deaktivierst. Der Nachteil dieser Methode ist jedoch, dass sie ältere Artikel nicht betrifft, sondern nur neue.
+
+=====Mit WP-Cli=====
+
+```bash
+wp post list --format=ids | xargs wp post update --comment_status=closed
+```
+====Mit Plugin deaktiviern====
+
+====Mit Snippet deaktiviern====
+
+[https://generatewp.com/snippet/ody3pya/ WordPress Kommentare Snippet]
+
+===Komplett aus dem Theme entfernen===
+
+==RSS Feeds abschalten==
+
+Wer keinen Feed in seinem Blog benötigt oder will, der kann selbigen auch gleich komplett deaktivieren. Dann wird der Feed innerhalb von WordPress gar nicht erst erstellt und vor allem kann er nicht abgerufen werden, was wiederum einen Hauch mehr Performance bedeuten kann. Also einfach alle RSS Feeds in WordPress deaktivieren, wenn ihr für selbige keine Verwendung habt. Das geht ganz einfach mit dem verlinkten WordPress Snippet.
+
+==HTTP Verbindungen blocken==
+
+Manch eine Erweiterung telefoniert gerne einmal nach Hause. Soll heißen: Schlechte Plugins verbinden sich ständig mit fremden Websites und Diensten, lesen eventuell sogar Informationen eurer Website aus. Um dem vorzubeugen, könnt ihr mit einem Snippet solche HTTP Verbindungen von WordPress blocken. Ganz einfach und effektiv. Aber vorsicht, denn manchmal funktioniert ein Plugin danach auch nicht mehr, weil es diese Funktion zwingend voraussetzt.
+
+
+==HTML Minify==
+
+Manch ein Plugin hinterlässt einen auffälligen Kommentar im HTML Code der Website. Manch ein Theme enthält HTML Kommentare und wenn ihr diese, warum auch immer, nicht von Hand entfernen wollt, dann hilft euch das folgende HTML Minify Snippet dabei. Das löscht aber nicht nur Kommentare im Quelltext, sondern minimiert auch noch sämtlichen Code. Javascript, Inline CSS, Kommentare, Leerzeichen – Alles wird vom HTML Minify Snippet reduziert und komprimiert, sodass wirklich nur das Nötigste übrig bleibt. Das Ergebnis: Eine deutlich verbesserte Ladezeit. Da das WordPress Snippet ein wenig größer ausfällt und hier nicht den ganzen Platz einnehmen soll, solltet ihr einfach den entsprechenden Artikel lese, der oben unter HTML Minify Snippet verlinkt wurde. Dort gibt es auch noch weitere Hinweise zum Thema und zur verbesserten Performance.
+
