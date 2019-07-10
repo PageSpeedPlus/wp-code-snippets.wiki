@@ -1,0 +1,3 @@
+==WordPress Kommentare==
+
+WordPress Kommentare sind schon lange ein heikles Thema. Auf der einen Seite sind die statischen Kommentare einfach nicht mehr zeitgemäß, auf der anderen sind sie nicht wirklich schnell geladen. Das hat viele Gründe, zum Beispiel den Flaschenhals Datenbank, aber auch die ressourcenhungrige Abwehr von Kommentar-Spam. Inzwischen haben sich daher auch Systeme wie Disqus etabliert, wobei im Grunde alle Konkurrenten von Disqus gar nicht mehr bestehen. Wer Kommentare via externen Service nutzen möchte, setzt daher auf Disqus, auch weil dieses inzwischen wirklich weit verbreitet ist und die meisten Internetaffinen Nutzer einen Account besitzen. Doch wie kann ein externer Service schneller sein, wo er doch erst geladen und integriert werden muss?
