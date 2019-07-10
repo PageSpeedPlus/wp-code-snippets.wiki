@@ -1,11 +1,11 @@
 ## Main Wikis
-  * [Linux / Ubuntu Wiki](https://github.com/PageSpeedPlus/ubuntu/wiki)
-  * [WordPress Dev Wiki](https://github.com/PageSpeedPlus/wp-code-snippets/wiki)
-  * [Web Development Wiki](https://github.com/PageSpeedPlus/Web-Development/wiki)
+  * [Ubuntu](https://github.com/PageSpeedPlus/ubuntu/wiki)
+  * [WordPress](https://github.com/PageSpeedPlus/wp-code-snippets/wiki)
+  * [Web Development](https://github.com/PageSpeedPlus/Web-Development/wiki)
 
-## WordPress Core
+## [WordPress Core](https://github.com/PageSpeedPlus/wp-code-snippets/wiki/WordPress-Core)
 
 ## Awesome
 
-* [Awesome WooCommerce](https://github.com/PageSpeedPlus/wp-code-snippets/wiki/Awesome-WooCommerce)
-* [Awesome WP Speed Up](https://github.com/PageSpeedPlus/wp-code-snippets/wiki/Awesome-WP-Speed-Up)
+* [WooCommerce](https://github.com/PageSpeedPlus/wp-code-snippets/wiki/Awesome-WooCommerce)
+* [Performance](https://github.com/PageSpeedPlus/wp-code-snippets/wiki/Awesome-WP-Speed-Up)
