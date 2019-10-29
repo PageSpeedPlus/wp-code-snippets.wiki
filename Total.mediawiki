@@ -8,4 +8,6 @@ Quelle: [https://wpexplorer-themes.com/total/docs-category/navigation/ Navigatio
 
 Sie können ganz einfach nicht anklickbare Menülinks zu jedem WordPress-Menü erstellen, indem Sie beim Einfügen eines benutzerdefinierten Links ein #-Symbol für die "URL" hinzufügen. Wenn ein Benutzer jedoch darauf klickt, wird der URL ein #-Symbol hinzugefügt. Total enthält eine einzigartige Klasse "nav-no-click", die Sie zu jedem Menüpunkt hinzufügen können, so dass der Link zu 100% nicht anklickbar ist.
 
+[[https://wpexplorer-themes.com/total/wp-content/uploads/sites/2/2014/11/no-click-nav1.png]]
+
 Quelle: [https://wpexplorer-themes.com/total/docs/adding-non-clickable-menu-links/ Adding Non-Clickable Menu Links]
