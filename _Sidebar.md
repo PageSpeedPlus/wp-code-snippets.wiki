@@ -8,6 +8,17 @@
 
 ## [WordPress Core](https://github.com/PageSpeedPlus/wp-code-snippets/wiki/WordPress-Core)
 
+
+## WordPress Themes
+* [Total](https://github.com/PageSpeedPlus/wp-code-snippets/wiki/Total)
+* [Impreza](https://github.com/PageSpeedPlus/wp-code-snippets/wiki/Impreza)
+* [Flatsome](https://github.com/PageSpeedPlus/wp-code-snippets/wiki/Flatsome)
+* [GenerateWP](https://github.com/PageSpeedPlus/wp-code-snippets/wiki/GenerateWP)
+
+
+## WordPress Plugins
+
+
 ## Awesome
 
 * [WooCommerce](https://github.com/PageSpeedPlus/wp-code-snippets/wiki/Awesome-WooCommerce)
