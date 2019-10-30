@@ -7,7 +7,7 @@
 
 
 ## [WordPress Core](https://github.com/PageSpeedPlus/wp-code-snippets/wiki/WordPress-Core)
-
+* [Wie man seine WordPress-Seite beschleunigt (Ultimativer 2019 Guide](https://kinsta.com/de/lernen/wordpress-beschleunigen/)
 
 ## WordPress Themes
 * [Total](https://github.com/PageSpeedPlus/wp-code-snippets/wiki/Total)
@@ -18,7 +18,7 @@
 
 ## WordPress Plugins
 * [NinjaFirewall](https://github.com/PageSpeedPlus/wp-code-snippets/wiki/NinjaFirewall)
-
+* [WP Rocket](https://github.com/PageSpeedPlus/wp-code-snippets/wiki/WP-Rocket)
 
 ## Awesome
 
