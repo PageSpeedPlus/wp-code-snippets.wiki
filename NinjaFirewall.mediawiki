@@ -1,9 +1,0 @@
-= [[https://speedwp.ch/wp-content/plugins/ninjafirewall/images/ninjafirewall_32.png]] NinjaFirewall =
-
-_toc_
-
-== [[https://speedwp.ch/wp-content/plugins/ninjafirewall/images/ninjafirewall_32.png]] Firewall Options ==
-
-=== Blocked user message [DEUTSCHE ÜBERSETZUNG] ===
-
- <br /><br /><br /><br /><center>Entschuldige <b>%%REM_ADDRESS%%</b>, leider kann Ihre Anfrage nicht bearbeitet werden.<br /> Aus Sicherheitsgründen wurde diese blockiert und protokolliert.<br /><br />%%NINJA_LOGO%%<br /><br /> Wenn Sie glauben, dass es sich um einen Fehler handelt, wenden Sie sich bitte an den Webmaster (abuse@mail.ch) und fügen Sie die folgende Vorfalls-ID bei:<br /><br />[ <b>#%%NUM_INCIDENT%%</b> ]</center>
