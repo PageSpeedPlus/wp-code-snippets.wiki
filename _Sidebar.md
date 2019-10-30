@@ -17,6 +17,7 @@
 
 
 ## WordPress Plugins
+* [NinjaFirewall](https://github.com/PageSpeedPlus/wp-code-snippets/wiki/NinjaFirewall)
 
 
 ## Awesome
