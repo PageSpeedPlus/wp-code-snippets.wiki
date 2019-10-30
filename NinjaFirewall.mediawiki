@@ -1,4 +1,4 @@
-= NinjaFirewall =
+[[https://speedwp.ch/wp-content/plugins/ninjafirewall/images/ninjafirewall_32.png]]
 __TOC__
 == Firewall Options ==
 
