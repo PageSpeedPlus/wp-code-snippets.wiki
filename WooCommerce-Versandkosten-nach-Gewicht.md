@@ -35,3 +35,5 @@ Mit rund 25 CHF Anschaffungskosten ist dieses Plugin ein echtes Schnäppchen im 
 
 * [Table Rate Shipping for WooCommerce Offiziell](https://demo.bolderelements.net/woocommerce-table-rate-shipping/)
 * [Table Rate Shipping for WooCommerce CodeCanyon](https://codecanyon.net/item/table-rate-shipping-for-woocommerce/3796656)
+* [Postversand](https://www.post.ch/de/pakete-versenden/pakete-ausland)
+
