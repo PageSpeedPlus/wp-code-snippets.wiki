@@ -20,6 +20,10 @@
 * [NinjaFirewall](https://github.com/PageSpeedPlus/wp-code-snippets/wiki/NinjaFirewall)
 * [WP Rocket](https://github.com/PageSpeedPlus/wp-code-snippets/wiki/WP-Rocket)
 
+## WooCommerce
+
+* [Versandkosten nach Gewicht](https://github.com/PageSpeedPlus/wp-code-snippets/wiki/WooCommerce-Versandkosten-nach-Gewicht)
+
 ## Awesome
 
 * [WooCommerce](https://github.com/PageSpeedPlus/wp-code-snippets/wiki/Awesome-WooCommerce)
