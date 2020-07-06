@@ -1,22 +1,8 @@
 # WooCommerce
 
 ## Resourcen
-
-<svg width="300" height="200" viewbox="0 0 3 2">
-  <desc>Frankreich</desc>
-  <rect x="0" y="0" width="1" height="2" fill="#0055A4" />
-  <rect x="1" y="0" width="1" height="2" fill="white" />
-  <rect x="2" y="0" width="1" height="2" fill="#EF4531" />  
-</svg>
-
- <svg width="300" height="200" viewbox="0 0 5 3">
-  <desc>Deutschland</desc> 
-  <rect x="0" y="0" width="5" height="1" fill="black" />
-  <rect x="0" y="1" width="5" height="1" fill="red" />
-  <rect x="0" y="2" width="5" height="1" fill="#fc0" />  
-</svg>
-
-[Landesflaggen](https://www.countryflags.com/de/)
+* [Landesflaggen](https://www.countryflags.com/de/)
+* [How to & When to Inline Images using Base64/SVG in WordPress](https://wpspeedmatters.com/base64-images-in-wordpress/)
 
 ### [walle](https://wallee.com/de/)
 * [walle --> Preise](https://app-wallee.com/pricing/ch)
