@@ -1,4 +1,8 @@
-Checklist:
+# [E-Commerce SEO - Evergreen Media AR GmbH](https://www.youtube.com/playlist?list=PLE0ZVoT8sphJEC26GmqEXJxCvamw8JJDe)
+
+
+***
+
 
 ## [Die 9 Elemente einer perfekten (SEO) Shop-Kategorieseite 💎](https://youtu.be/hYZKwsm3Wok)
 
