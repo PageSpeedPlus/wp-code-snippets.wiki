@@ -1,5 +1,11 @@
 # WooCommerce
 
+
+## Multisite 
+
+* **[Multisite Global Media](https://github.com/bueltge/multisite-global-media)**: Multisite Global Media ist ein WordPress-Plugin, mit dem Medien über das Multisite-Netzwerk gemeinsam genutzt werden können.
+* **[Must Use Loader](https://github.com/bueltge/must-use-loader)**: Dieses kleine Plugin scannt und schließt alle Plugins in Unterverzeichnissen aus dem Must Use Plugin-Ordner ein.
+
 ## Resourcen
 * [Landesflaggen](https://www.countryflags.com/de/)
 * [How to & When to Inline Images using Base64/SVG in WordPress](https://wpspeedmatters.com/base64-images-in-wordpress/)
