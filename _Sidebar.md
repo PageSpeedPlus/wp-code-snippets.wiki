@@ -14,16 +14,16 @@
 * [Flatsome](https://github.com/PageSpeedPlus/wp-code-snippets/wiki/Flatsome)
 * [GenerateWP](https://github.com/PageSpeedPlus/wp-code-snippets/wiki/GenerateWP)
 
-
 ## WordPress Plugins
 * [NinjaFirewall](https://github.com/PageSpeedPlus/wp-code-snippets/wiki/NinjaFirewall)
 * [WP Rocket](https://github.com/PageSpeedPlus/wp-code-snippets/wiki/WP-Rocket)
 
 ## [WooCommerce](https://github.com/PageSpeedPlus/wp-code-snippets/wiki/WooCommerce)
-
 * [Versandkosten nach Gewicht](https://github.com/PageSpeedPlus/wp-code-snippets/wiki/WooCommerce-Versandkosten-nach-Gewicht)
 
-## Awesome
+## WPCli
+* [WP-CLI](https://github.com/PageSpeedPlus/wiki/wiki/WP-Cli)
 
+## Awesome
 * [WooCommerce](https://github.com/PageSpeedPlus/wp-code-snippets/wiki/Awesome-WooCommerce)
 * [Performance](https://github.com/PageSpeedPlus/wp-code-snippets/wiki/Awesome-WP-Speed-Up)
